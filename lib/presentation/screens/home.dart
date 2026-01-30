@@ -123,6 +123,7 @@ class _HomePageState extends State<HomePage> {
               ),
           ],
         ),
+        
 
         if (word.phonetic.isNotEmpty)
           Text(word.phonetic, style: const TextStyle(color: Colors.grey)),
